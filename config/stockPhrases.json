@@ -1,0 +1,64 @@
+{
+  "phrases": [
+    {
+      "phrase": "delve into",
+      "action": "replace",
+      "replacements": ["explore", "examine", "look at"]
+    },
+    {
+      "phrase": "moreover",
+      "action": "replace",
+      "replacements": ["also", "besides", "and"]
+    },
+    {
+      "phrase": "furthermore",
+      "action": "replace",
+      "replacements": ["also", "on top of that", "beyond that"]
+    },
+    {
+      "phrase": "in today's fast-paced world",
+      "action": "remove",
+      "replacements": ["today", "nowadays"]
+    },
+    {
+      "phrase": "it is important to note",
+      "action": "remove",
+      "replacements": ["note that", "keep in mind"]
+    },
+    {
+      "phrase": "a testament to",
+      "action": "replace",
+      "replacements": ["proof of", "a sign of", "evidence of"]
+    },
+    {
+      "phrase": "tapestry",
+      "action": "replace",
+      "replacements": ["mix", "blend", "range"]
+    },
+    {
+      "phrase": "navigate the complexities",
+      "action": "replace",
+      "replacements": ["handle the details", "work through", "manage"]
+    },
+    {
+      "phrase": "in conclusion",
+      "action": "remove",
+      "replacements": ["finally", "to wrap up"]
+    },
+    {
+      "phrase": "ultimately",
+      "action": "replace",
+      "replacements": ["in the end", "finally"]
+    },
+    {
+      "phrase": "needless to say",
+      "action": "remove",
+      "replacements": []
+    },
+    {
+      "phrase": "at the end of the day",
+      "action": "replace",
+      "replacements": ["ultimately", "in practice", "when it comes down to it"]
+    }
+  ]
+}

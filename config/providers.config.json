@@ -1,0 +1,95 @@
+{
+  "providers": [
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "enabled": true,
+      "kind": "cloud",
+      "priority": 1,
+      "model": "gemini-2.0-flash",
+      "maxInputTokens": 32768,
+      "maxOutputTokens": 8192,
+      "requestsPerMin": 15,
+      "requestsPerDay": 1500,
+      "notes": "Free tier via Google AI Studio; fast and reliable for Pass 1 & Pass 2."
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "enabled": true,
+      "kind": "cloud",
+      "priority": 2,
+      "model": "llama-3.3-70b-versatile",
+      "maxInputTokens": 16384,
+      "maxOutputTokens": 4096,
+      "requestsPerMin": 30,
+      "requestsPerDay": 14400,
+      "notes": "High-speed inference; good fallback for cloud-first routing."
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter (Free)",
+      "enabled": true,
+      "kind": "cloud",
+      "priority": 3,
+      "model": "meta-llama/llama-3.3-70b-instruct:free",
+      "maxInputTokens": 16384,
+      "maxOutputTokens": 4096,
+      "requestsPerMin": 20,
+      "requestsPerDay": 200,
+      "notes": "Free-tagged models on OpenRouter."
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "enabled": false,
+      "kind": "cloud",
+      "priority": 4,
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "maxInputTokens": 8192,
+      "maxOutputTokens": 2048,
+      "requestsPerMin": 60,
+      "requestsPerDay": 10000,
+      "notes": "Requires Cloudflare Account ID and API token."
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "enabled": false,
+      "kind": "cloud",
+      "priority": 5,
+      "model": "mistral-small-latest",
+      "maxInputTokens": 16384,
+      "maxOutputTokens": 4096,
+      "requestsPerMin": 10,
+      "requestsPerDay": 1000,
+      "notes": "Free experiment tier on La Plateforme."
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama (Local)",
+      "enabled": true,
+      "kind": "local",
+      "priority": 10,
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "maxInputTokens": 8192,
+      "maxOutputTokens": 2048,
+      "requestsPerMin": 120,
+      "requestsPerDay": 100000,
+      "notes": "Local Ollama daemon at http://127.0.0.1:11434."
+    },
+    {
+      "id": "openai_compat_local",
+      "name": "Local OpenAI-Compatible Server",
+      "enabled": false,
+      "kind": "local",
+      "priority": 11,
+      "model": "local-model",
+      "maxInputTokens": 8192,
+      "maxOutputTokens": 2048,
+      "requestsPerMin": 120,
+      "requestsPerDay": 100000,
+      "notes": "Optional LM Studio, llama.cpp server, or vLLM endpoint."
+    }
+  ]
+}

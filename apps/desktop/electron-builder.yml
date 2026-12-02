@@ -1,0 +1,20 @@
+appId: com.humaniser.desktop
+productName: Humaniser
+electronVersion: "33.3.1"
+directories:
+  output: release
+files:
+  - out/**
+extraResources:
+  - from: ../../config
+    to: config
+win:
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+publish: null

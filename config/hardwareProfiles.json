@@ -1,0 +1,32 @@
+{
+  "profiles": {
+    "lite": {
+      "id": "lite",
+      "maxRamGb": 8,
+      "defaultRouting": "cloud_first",
+      "localModelClass": "3-4B Q4",
+      "localChunkWords": [100, 150],
+      "pass2OnLocal": false,
+      "ollamaNumCtx": 4096,
+      "ollamaKeepAlive": "0",
+      "cloudConcurrency": 2,
+      "localConcurrency": 1,
+      "minFreeRamMbForLocal": 2500,
+      "minFreeRamMbForEmbeddings": 1500
+    },
+    "standard": {
+      "id": "standard",
+      "minRamGb": 12,
+      "defaultRouting": "local_first",
+      "localModelClass": "7-9B Q4",
+      "localChunkWords": [150, 250],
+      "pass2OnLocal": true,
+      "ollamaNumCtx": 8192,
+      "ollamaKeepAlive": "5m",
+      "cloudConcurrency": 2,
+      "localConcurrency": 1,
+      "minFreeRamMbForLocal": 4500,
+      "minFreeRamMbForEmbeddings": 1500
+    }
+  }
+}

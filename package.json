@@ -1,0 +1,28 @@
+{
+  "name": "humaniser",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/desktop",
+    "packages/core",
+    "eval"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=apps/desktop run dev",
+    "build": "npm --workspace=packages/core run build && npm --workspace=apps/desktop run build",
+    "dist": "npm --workspace=packages/core run build && npm --workspace=apps/desktop run dist",
+    "eval": "npm --workspace=eval run eval",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "typecheck": "npm --workspace=packages/core run typecheck && npm --workspace=apps/desktop run typecheck && npm --workspace=eval run typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint": "^9.18.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.0.4",
+    "zod": "^3.24.1"
+  }
+}
